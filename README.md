@@ -9,7 +9,7 @@
 ## Featured Projects
 <br>[**E-commerce API**](https://github.com/drizzy1772/E-commerce-API):
 <br>Complete REST-API with **FastAPI**, **PostgreSQL**, **Redis** and **SQLAlchemy 2.0**<br>
-<br>[**Content-Analytics API**](https://github.com/drizzy1772/StreamingAPI):
+<br>[**UserPulse**](https://github.com/drizzy1772/StreamingAPI):
 <br>Content tracking system with **FastAPI**, **Celery**, **SQLAlchemy**<br>
 <br>[**BookStore API**](https://github.com/drizzy1772/BookAPIshka):
 <br>Book-Store RESTAPI with **SQLAlchemy**, **Alembic**, **PostgreSQL**,  **JWT**<br><br><br>💫 About Me<br><br>🔭 Currently focused on FastAPI, async systems, and distributed task processing<br>🛠️ Building real-world projects covering auth, caching, background jobs, and CI/CD<br>🌱 Deepening knowledge in System Design, Clean Architecture, and Cloud Infrastructure<br>🤝 Open to collaboration on interesting backend projects<br><br>
