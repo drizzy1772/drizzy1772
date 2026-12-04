@@ -1,10 +1,10 @@
 <p align="center"><b>Hi 👋, I'm Bohdan:</b></p>
-<p align="center"><b>Python Backend Developer | REST APIs & Async Systems</b></p>
+<p align="center"><b>Backend Developer | REST APIs & Async Systems</b></p>
 <p align="center"><em>Specializing in building microservices, backend systems, system design</em></p>
 
 
 ## About me
-<br>Junior Python Backend Developer, specializing in building scalable **microservices** and high-performance **APIs** with FastAPI, PostgreSQL, and Redis.<br>
+<br>Backend Developer, specializing in building scalable **microservices** and high-performance **APIs** with FastAPI, PostgreSQL, and Redis.<br>
 
 ## Featured Projects
 <br>[**E-commerce API**](https://github.com/drizzy1772/E-commerce-API):
