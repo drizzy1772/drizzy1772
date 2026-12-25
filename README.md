@@ -4,7 +4,7 @@
 
 
 ## About me
-<br>Backend Developer, specializing in building scalable **microservices** and high-performance **APIs** with FastAPI, PostgreSQL, and Redis.<br>
+<br>Backend Developer, specializing in building scalable **microservices** and high-performance **APIs**, als work with **AI**.<br>
 
 ## Featured Projects
 <br>[**E-commerce API**](https://github.com/drizzy1772/E-commerce-API):
