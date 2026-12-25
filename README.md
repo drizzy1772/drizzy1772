@@ -1,5 +1,5 @@
 <p align="center"><b>Hi 👋, I'm Bohdan:</b></p>
-<p align="center"><b>Backend Developer | REST APIs & Async Systems & AI systems</b></p>
+<p align="center"><b>Backend Developer | REST APIs & Async Systems | AI systems</b></p>
 <p align="center"><em>Specializing in building microservices, backend systems, system design</em></p>
 
 
